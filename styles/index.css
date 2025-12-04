@@ -1,0 +1,28 @@
+body {min-width: 440px; padding: 0 16px;}
+
+body header {display: flex; justify-content: space-between; align-items: center; margin: 15px auto;}
+body header .left_menu a, body header .right_menu a {width: 26px; display: inline-block;}
+body header .left_menu a img, body header .right_menu a img {width: 100%;}
+body header .left_menu {display: flex; align-items: center;}
+body header .right_menu a {margin: auto 10px;}
+
+body main {}
+body main .to_do {font-size: 1.563rem; font-weight: 700; margin: 10px 0 25px;}
+
+body main .to_do_list li {margin: 15px 0;}
+body main .to_do_list .memo_before {margin-left: 30px;}
+body main .to_do_list .memo_before .text_input {border-bottom: 1px solid #E4E4E4; width: 100%; font-size: 0.938rem;}
+
+body main .to_do_list .memo_after {display: none; align-items: center; gap: 5px;}
+body main .to_do_list .memo_after  .check_input {position: absolute; opacity: 0;}
+body main .to_do_list .memo_after  .check_span 
+{width: 20px; height: 20px; background-image: url(../images/check_box.png); background-size: contain; background-position: center;}
+body main .to_do_list .memo_after .check_input:checked + .check_span {background-image: url(../images/check.png);}
+body main .to_do_list .memo_after .memo {border-bottom: 1px solid #E4E4E4; width: 100%; font-size: 0.938rem;}/* 체크 전 */
+
+
+body main .memo_add {display: flex; align-items: center; gap: 5px; position: fixed; bottom: 50px;}
+body main .memo_add .puls {width: 35px;}
+body main .memo_add .puls img:hover {transform: scale(1.1);}
+body main .memo_add .puls img {width: 100%;}
+body main .memo_add .add {font-size: 1.125rem; font-weight: 600;}

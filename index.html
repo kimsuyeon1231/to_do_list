@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>오늘 할일</title>
+    <link rel="stylesheet" href="./styles/reset.css">
+    <link rel="stylesheet" href="./styles/index.css">
+    <!--프리텐다드(v1.3.9) 웹글꼴 연결주소-->
+    <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard-dynamic-subset.min.css" />
+    <script src="./script/index.js" defer></script>
+</head>
+<body>
+    <header>
+        <div class="left_menu">
+            <a href="#"><img src="./images/prev.png" alt="목록"></a>
+            <p class="list">목록</p>
+        </div>
+        <div class="right_menu">
+            <a href="#"><img src="./images/search.png" alt="검색"></a>
+            <a href="#"><img src="./images/share.png" alt="공유"></a>
+            <a href="#"><img src="./images/more.png" alt="기타메뉴 더보기"></a>
+        </div>
+    </header>
+    <main>
+        <h1 class="to_do">오늘 할일</h1>
+        <ul class="to_do_list">
+            <li class="memo_before">
+                <input type="text" class="text_input">
+            </li>
+            <li class="memo_after">
+                <input type="checkbox" name="check_box" class="check_input">
+                <span class="check_span"></span>
+                <input type="text" class="memo">
+            </li>
+        </ul>
+        <div class="memo_add">
+            <button type="button" class="puls"><img src="./images/plus.png" alt=""></button>
+            <p class="add">할일 추가하기</p>
+        </div>
+    </main>
+</body>
+</html>
